@@ -8,9 +8,7 @@ class Solution {
                 current.append(s.charAt(i));
             }
             else{
-                char prev = s.charAt(i - 1);
-            int shift = s.charAt(i) - '0';
-            current.append((char) (prev + shift));
+            current.append((char) (s.charAt(i - 1) +( s.charAt(i) - '0')));
             }
         }
 
