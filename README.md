@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0387-first-unique-character-in-a-string](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0567-permutation-in-string](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/0567-permutation-in-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2409-count-days-spent-together](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
