@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0567-permutation-in-string](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/0567-permutation-in-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2409-count-days-spent-together](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Queue
 |  |
 | ------- |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1267-count-servers-that-communicate](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -63,11 +66,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishwajeetkapurkar-crypto/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
