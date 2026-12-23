@@ -5,8 +5,8 @@ class Solution {
         
         for (int i=0 ; i<nums.length ; i++){
 
-            int largest=nums[i];
-            int smallest=nums[i];
+            long largest=nums[i];
+            long smallest=nums[i];
 
             for(int j=i; j<nums.length ; j++){
                 if(nums[j]>largest){
@@ -17,7 +17,7 @@ class Solution {
                     smallest=nums[j];
                 }
 
-                result+= (long) (largest-smallest);
+                result+= (largest-smallest);
             }           
         }
         return result;
