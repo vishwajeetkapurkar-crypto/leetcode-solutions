@@ -1,27 +1,15 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
+        HashSet<Integer> activeBulbs = new HashSet<>();
 
-        TreeMap<Integer, Boolean> map = new TreeMap<>();
-
-        for (int i = 0; i < bulbs.size(); i++) {
-
-            if (map.containsKey(bulbs.get(i))) {
-                map.put(bulbs.get(i), !map.get(bulbs.get(i)));
-            }
-
-            else {
-                map.put(bulbs.get(i), true);
+        for (int bulb : bulbs) {
+            if (!activeBulbs.add(bulb)) {
+                activeBulbs.remove(bulb);
             }
         }
 
-        bulbs.clear();
-
-        for (Integer key : map.keySet()) {
-            if (map.get(key)) {
-                bulbs.add(key); 
-            }
-        }
-
-        return bulbs;
+        List<Integer> result = new ArrayList<>(activeBulbs);
+        Collections.sort(result);
+        return result;
     }
 }
